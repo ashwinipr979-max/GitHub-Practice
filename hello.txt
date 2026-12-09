@@ -1,0 +1,5 @@
+Hello GitHub!
+
+My name is Ashwini.
+This is my first GitHub file.
+I am learning Git and GitHub step by step.
